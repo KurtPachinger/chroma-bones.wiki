@@ -1,6 +1,6 @@
 Welcome to the chroma-bones wiki!
 
-## Experience
+## Overview
 * Photo undergoes background removal and isolated area(s) become skinned mesh.
 
 ### User Input
